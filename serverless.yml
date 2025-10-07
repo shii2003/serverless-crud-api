@@ -1,0 +1,32 @@
+service: express-crud-api
+frameworkVersion: "3"
+
+provider:
+  name: aws
+  runtime: nodejs22.x
+  region: ap-south-1
+  # environment:
+  #   # DB connection strings etc, e.g. MONGODB_URI
+
+functions:
+  api:
+    handler: dist/handlers/lambda.handler
+    events:
+      - httpApi:
+          path: /{proxy+}
+          method: ANY
+      - httpApi:
+          path: /
+          method: ANY
+
+plugins:
+  - serverless-esbuild
+  - serverless-offline
+
+custom:
+  esbuild:
+    bundle: true
+    target: node18
+    minify: false
+    sourcemap: true
+    exclude: ["aws-sdk"]

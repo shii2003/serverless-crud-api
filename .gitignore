@@ -1,0 +1,36 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+
+# TypeScript build output
+dist/
+build/
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# Serverless
+.serverless/
+.webpack/
+.sls-next-build/
+.sls-plugins/
+
+# AWS credentials (just in case)
+.aws/
+
+# Logs
+*.log
+logs/
+*.csv
+
+# macOS / OS files
+.DS_Store
+Thumbs.db
+
+#

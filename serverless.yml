@@ -1,12 +1,10 @@
 service: express-crud-api
-frameworkVersion: "3"
+frameworkVersion: "4"
 
 provider:
   name: aws
   runtime: nodejs22.x
   region: ap-south-1
-  # environment:
-  #   # DB connection strings etc, e.g. MONGODB_URI
 
 functions:
   api:
@@ -20,10 +18,9 @@ functions:
           method: ANY
 
 plugins:
-  - serverless-esbuild
   - serverless-offline
 
-custom:
+build:
   esbuild:
     bundle: true
     target: node18

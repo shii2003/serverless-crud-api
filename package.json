@@ -20,6 +20,7 @@
     "@types/aws-lambda": "^8.10.155",
     "@types/express": "^5.0.3",
     "@types/node": "^24.7.0",
+    "serverless": "^4.0.0",
     "serverless-offline": "^14.4.0",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
